@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Tracking Output</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-blue-100 via-white to-green-100 min-h-screen flex flex-col">
+
+  <!-- Navbar -->
+  <nav class="bg-blue-600 text-white p-4 rounded-b-2xl shadow-lg flex justify-between items-center">
+    <!-- Logo Profesional -->
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="logo.png" alt="Logo Tracking" class="h-10 w-10 object-contain">
+      <span class="font-bold text-xl">Tracking Output</span>
+    </a>
+
+    <!-- Menu Navigasi -->
+    <div class="flex gap-6">
+      <a href="index.html" class="font-semibold underline hover:text-yellow-300 transition">Home</a>
+      <a href="tracking-line.html" class="hover:underline hover:text-yellow-300 transition">Tracking Line</a>
+      <a href="tracking-hpc.html" class="hover:underline hover:text-yellow-300 transition">Tracking HPC</a>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="flex-grow flex flex-col justify-center items-center px-4">
+    <div class="relative max-w-3xl w-full mt-10 bg-white shadow-2xl rounded-3xl p-8 text-center overflow-hidden">
+      <!-- Background Circle Decoration -->
+      <div class="absolute -top-20 -left-20 w-60 h-60 bg-blue-200 rounded-full opacity-50 animate-pulse"></div>
+      <div class="absolute -bottom-20 -right-20 w-72 h-72 bg-green-200 rounded-full opacity-40 animate-pulse"></div>
+
+      <h1 class="text-3xl sm:text-4xl font-bold mb-4 text-blue-700">Selamat Datang di Sistem Tracking Output</h1>
+      <p class="text-gray-700 mb-6 text-lg">
+        Sistem ini digunakan untuk memantau output harian baik berdasarkan <b>Line Produksi</b> maupun <b>Operator HPC</b> secara real-time.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4 mt-4">
+        <a href="tracking-line.html" class="bg-blue-600 text-white px-6 py-3 rounded-xl shadow-lg hover:bg-blue-700 transition transform hover:-translate-y-1">
+          Tracking HPC
+        </a>
+        <a href="tracking-hpc.html" class="bg-green-600 text-white px-6 py-3 rounded-xl shadow-lg hover:bg-green-700 transition transform hover:-translate-y-1">
+          Tracking Printing
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-blue-600 text-white mt-10 p-4 text-center rounded-t-2xl shadow-inner">
+    &copy; 2025 Sistem Tracking Output. Dibuat dengan ❤️ oleh syifa.
+  </footer>
+
+</body>
+</html>

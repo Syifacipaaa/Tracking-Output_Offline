@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tracking HPC</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 p-4 sm:p-6">
+
+  <nav class="bg-blue-600 text-white p-4 rounded-lg flex justify-center gap-6 mb-6">
+    <a href="index.html" class="hover:underline">🏠 Home</a>
+    <a href="tracking-line.html" class="hover:underline">📊 Tracking HPC</a>
+    <a href="tracking-hpc.html" class="font-semibold underline">👷 Tracking Printing</a>
+  </nav>
+
+  <div class="max-w-6xl mx-auto bg-white shadow-lg rounded-2xl p-4 sm:p-6">
+    <div class="flex justify-between items-center mb-4">
+      <h1 class="text-xl sm:text-2xl font-bold">Tracking Output Printing</h1>
+      <a href="index.html" class="text-blue-600 hover:underline">← Kembali</a>
+    </div>
+
+    <!-- Pilihan tanggal, SO, artikel, shift, lembur -->
+    <div class="mb-4 flex flex-col sm:flex-row sm:items-center gap-3 flex-wrap">
+
+      <div class="flex flex-col sm:flex-row sm:items-center gap-2">
+        <label class="font-semibold">Tanggal:</label>
+        <input type="date" id="dateInput" class="border rounded-md p-2 flex-1 sm:w-auto">
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:items-center gap-2">
+        <label class="font-semibold">SO:</label>
+        <input type="text" id="soInput" placeholder="Masukkan SO" class="border rounded-md p-2 w-32 sm:w-40">
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:items-center gap-2">
+        <label class="font-semibold">Artikel:</label>
+        <input type="text" id="artikelInput" placeholder="Masukkan Artikel" class="border rounded-md p-2 w-32 sm:w-40">
+      </div>
+
+      <div class="flex items-center gap-2">
+        <label class="font-semibold">Shift:</label>
+        <select id="shiftSelect" class="border rounded-md p-2">
+          <option value="1">Shift 1 (07.00 - 16.00)</option>
+          <option value="2">Shift 2 (21.30 - 06.30)</option>
+        </select>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <label class="font-semibold">Lembur (Jam):</label>
+        <select id="overtimeSelect" class="border rounded-md p-2 w-20">
+          <option value="0">0</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+        </select>
+      </div>
+
+    </div>
+
+    <!-- Tabel -->
+    <div class="overflow-x-auto">
+      <table class="w-full border border-gray-400 text-center text-sm sm:text-base" id="hpcTable">
+        <thead id="tableHeader" class="bg-gray-200"></thead>
+        <tbody id="outputTable"></tbody>
+      </table>
+    </div>
+
+    <!-- Summary box -->
+<div id="summaryBox" class="mt-6 p-4 bg-blue-50 rounded-lg shadow text-lg">
+  <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center font-semibold">
+
+    <div class="flex flex-col">
+      <span class="text-gray-600">Total Output OK</span>
+      <span id="sumOk" class="text-xl font-bold">0</span>
+    </div>
+
+    <div class="flex flex-col">
+      <span class="text-gray-600">Total Defect</span>
+      <span id="sumDefect" class="text-xl font-bold">0</span>
+    </div>
+
+    <div class="flex flex-col">
+      <span class="text-gray-600">RFT Total</span>
+      <span id="sumRft" class="text-xl font-bold">0%</span>
+    </div>
+
+  </div>
+</div>
+
+
+    <button id="addRowBtn" class="mt-4 bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700">
+      + Tambah Baris
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
